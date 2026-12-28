@@ -1,0 +1,11 @@
+# 个人记录与本地配置
+/private/
+.env
+.env.*
+*.local.xlsx
+
+# Office 临时文件与系统缓存
+~$*
+.DS_Store
+Thumbs.db
+__pycache__/
